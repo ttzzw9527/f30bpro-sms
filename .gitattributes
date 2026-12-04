@@ -1,0 +1,10 @@
+# 设备上的 shell 脚本必须是 LF，否则推上去 sh 直接报 syntax error
+*.sh   text eol=lf
+# Windows 脚本用 CRLF
+*.bat  text eol=crlf
+*.ps1  text eol=crlf
+*.md   text eol=lf
+# 前端文件原样保存
+*.html text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf
